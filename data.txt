@@ -1,0 +1,5 @@
+Machine learning is a field of AI that allows systems to learn from data.
+Deep learning is a subset of machine learning.
+Cybersecurity involves protecting systems from attacks.
+AI stands for Artificial Intelligence.
+Python is a popular programming language for AI.

@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+requests
+groq
+sentence-transformers
+faiss-cpu
+numpy
+python-dotenv
+pydantic
